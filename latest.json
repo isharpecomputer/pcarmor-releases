@@ -1,8 +1,8 @@
 {
-  "version": "1.4.10",
-  "installerUrl": "https://github.com/isharpecomputer/pcarmor-releases/releases/download/v1.4.10/PCArmor-Setup-1.4.10.exe",
-  "sha256": "5BF9D8D71E680919FCB9895047CE430DCC55E8F99E0BCECCE05B2978D45FEBF3",
-  "sizeBytes": 70447736,
-  "releasedUtc": "2026-11-06T12:30:42Z",
-  "notes": "Signed as iSharpe Computer Solutions, so Windows Smart App Control trusts the installer and the app."
+  "version": "1.4.11",
+  "installerUrl": "https://github.com/isharpecomputer/pcarmor-releases/releases/download/v1.4.11/PCArmor-Setup-1.4.11.exe",
+  "sha256": "CFD2FC59F1C931FE4247ACF5321263F2D9360C03DA4916F8BA8A0101F909080F",
+  "sizeBytes": 70451400,
+  "releasedUtc": "2026-12-22T21:16:51Z",
+  "notes": "The main button is now a quick scan. A full scan, with Windows Defender, is the small link under it."
 }
